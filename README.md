@@ -14,9 +14,6 @@ I'm a **Software Engineering Student** and an aspiring **Full Stack Developer** 
 * **Data & AI:** Data Analysis (Cisco Certified), Machine Learning, AI Logic
 * **Tools:** Git, GitHub, Docker (learning)
 
-### 📈 Stats:
-![Felicia's GitHub stats](https://github-readme-stats.vercel.app/api?username=feliciavieira&show_icons=true&theme=radical)
-
 ---
 
 ### 📫 How to reach me:
